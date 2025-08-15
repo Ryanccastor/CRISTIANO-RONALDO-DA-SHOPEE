@@ -1,0 +1,36 @@
+****estilos.css****
+
+@font-face {
+    font-family:Titulo;
+    src:url(../fontes/ANODETONOONE.TTF);
+
+}
+
+hl {
+    font-family:Titulo;
+    font-size:40px;
+    color:#603A03;
+
+}
+
+body {
+    background-image:url(../imgs/fundo.jps);
+
+}
+
+#container{
+    width:950px;
+    height:auto;
+    position:relative;
+    margin-right:auto;
+
+}
+
+#fundoGame {
+    width:950px;
+    height:630px;
+    background-image:url(../imgs/fundo_game.jps);
+    border-color:#FFF;
+    border:style:solid;
+
+}
